@@ -1,0 +1,1610 @@
+
+:root {
+    --primary: #ff6b00;
+    --secondary: #ff944d;
+    --light: #fff8f0;
+    --dark: #222;
+}
+
+/* ================================
+   PROFILE EDIT PAGE
+================================ */
+
+.profile-edit-page {
+    background: var(--light);
+    min-height: 100vh;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+/* Main Card */
+
+.profile-edit-card {
+    background: #ffffff;
+    border-radius: 18px;
+    overflow: hidden;
+    box-shadow: 0 10px 35px rgba(255, 107, 0, 0.09);
+}
+
+/* Header */
+
+.profile-edit-header {
+    background: linear-gradient(135deg, var(--primary), var(--secondary));
+    color: white;
+    text-align: center;
+    padding: 35px 20px 30px;
+    position: relative;
+}
+
+.profile-back-btn {
+    position: absolute;
+    top: 20px;
+    left: 20px;
+    width: 38px;
+    height: 38px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    border: 1px solid rgba(255,255,255,0.4);
+    border-radius: 10px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.profile-back-btn:hover {
+    background: white;
+    color: var(--primary);
+}
+
+.header-icon {
+    width: 52px;
+    height: 52px;
+    background: rgba(255,255,255,0.2);
+    border-radius: 15px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 23px;
+    margin: 0 auto 12px;
+}
+
+.profile-edit-header h2 {
+    font-size: 25px;
+    font-weight: 700;
+    margin-bottom: 5px;
+}
+
+.profile-edit-header p {
+    color: rgba(255,255,255,0.85);
+    font-size: 13px;
+    margin: 0;
+}
+
+/* Form Body */
+
+.profile-edit-body {
+    padding: 30px 35px;
+}
+
+/* Profile Image */
+
+.profile-image-section {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.profile-image-wrapper {
+    width: 115px;
+    height: 115px;
+    position: relative;
+    margin: 0 auto 12px;
+}
+
+.profile-img {
+    width: 115px;
+    height: 115px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 4px solid #ffe5d1;
+    box-shadow: 0 4px 12px rgba(255,107,0,0.12);
+}
+
+.upload-icon {
+    position: absolute;
+    right: 0;
+    bottom: 3px;
+    width: 35px;
+    height: 35px;
+    background: var(--primary);
+    color: white;
+    border: 3px solid white;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.upload-icon:hover {
+    background: #e65f00;
+    transform: scale(1.08);
+}
+
+.profile-image-section h5 {
+    font-size: 16px;
+    font-weight: 700;
+    color: var(--dark);
+    margin-bottom: 3px;
+}
+
+.profile-image-section p {
+    color: #999;
+    font-size: 12px;
+    margin-bottom: 10px;
+}
+
+.profile-file-input {
+    max-width: 260px;
+    margin: 0 auto;
+    font-size: 12px;
+}
+
+.profile-file-input:focus {
+    border-color: var(--secondary);
+    box-shadow: 0 0 0 3px rgba(255,107,0,0.1);
+}
+
+/* Divider */
+
+.profile-divider {
+    height: 1px;
+    background: #f3e8df;
+    margin: 25px 0;
+}
+
+/* Input Fields */
+
+.profile-label {
+    display: block;
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--dark);
+    margin-bottom: 8px;
+}
+
+.profile-input-wrapper {
+    position: relative;
+}
+
+.profile-input-wrapper > i {
+    position: absolute;
+    left: 15px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: var(--secondary);
+    font-size: 15px;
+    z-index: 2;
+}
+
+.profile-input-wrapper .form-control {
+    height: 48px;
+    padding-left: 43px;
+    border: 1px solid #f0dfd2;
+    border-radius: 10px;
+    background: #fffaf6;
+    font-size: 13px;
+    color: var(--dark);
+    transition: 0.25s;
+}
+
+.profile-input-wrapper .form-control:focus {
+    background: #ffffff;
+    border-color: var(--primary);
+    box-shadow: 0 0 0 3px rgba(255,107,0,0.1);
+}
+
+.profile-input-wrapper .form-control::placeholder {
+    color: #b5aaa2;
+}
+
+/* Validation */
+
+.profile-input-wrapper .form-control.is-invalid {
+    border-color: #dc3545;
+}
+
+.profile-input-wrapper .form-control.is-invalid:focus {
+    box-shadow: 0 0 0 3px rgba(220,53,69,0.1);
+}
+
+/* Buttons */
+
+.profile-action-buttons {
+    display: flex;
+    gap: 12px;
+    margin-top: 25px;
+}
+
+.profile-cancel-btn,
+.profile-update-btn {
+    flex: 1;
+    height: 46px;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 13px;
+    font-weight: 600;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.profile-cancel-btn {
+    background: #fff3e9;
+    color: #8c5a36;
+    border: 1px solid #f5ddca;
+}
+
+.profile-cancel-btn:hover {
+    background: #ffe5d1;
+    color: var(--dark);
+}
+
+.profile-update-btn {
+    background: linear-gradient(135deg, var(--primary), var(--secondary));
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+.profile-update-btn:hover {
+    background: var(--primary);
+    color: white;
+    transform: translateY(-2px);
+    box-shadow: 0 5px 12px rgba(255,107,0,0.25);
+}
+
+/* Responsive */
+
+@media (max-width: 576px) {
+
+    .profile-edit-body {
+        padding: 25px 20px;
+    }
+
+    .profile-edit-header {
+        padding: 30px 15px 25px;
+    }
+
+    .profile-edit-header h2 {
+        font-size: 22px;
+    }
+
+    .profile-action-buttons {
+        flex-direction: column-reverse;
+    }
+}
+
+/* =============================================================================================================================== */
+
+/* ================================
+   CHANGE PASSWORD PAGE
+================================ */
+
+.password-edit-page {
+    background: var(--light);
+    min-height: 100vh;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+/* Main Card */
+
+.password-edit-card {
+    background: #ffffff;
+    border-radius: 18px;
+    overflow: hidden;
+    box-shadow: 0 10px 35px rgba(255, 107, 0, 0.09);
+}
+
+/* Header */
+
+.password-edit-header {
+    background: linear-gradient(135deg, var(--primary), var(--secondary));
+    color: white;
+    text-align: center;
+    padding: 35px 20px 30px;
+    position: relative;
+}
+
+.password-back-btn {
+    position: absolute;
+    top: 20px;
+    left: 20px;
+    width: 38px;
+    height: 38px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    border: 1px solid rgba(255,255,255,0.4);
+    border-radius: 10px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.password-back-btn:hover {
+    background: white;
+    color: var(--primary);
+}
+
+.password-header-icon {
+    width: 52px;
+    height: 52px;
+    background: rgba(255,255,255,0.2);
+    border-radius: 15px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 23px;
+    margin: 0 auto 12px;
+}
+
+.password-edit-header h2 {
+    font-size: 25px;
+    font-weight: 700;
+    margin-bottom: 5px;
+}
+
+.password-edit-header p {
+    color: rgba(255,255,255,0.85);
+    font-size: 13px;
+    margin: 0;
+}
+
+/* Form Body */
+
+.password-edit-body {
+    padding: 35px;
+}
+
+/* Security Information */
+
+.password-info {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 13px 15px;
+    background: #fff8f0;
+    border: 1px solid #ffe2cc;
+    border-radius: 10px;
+    margin-bottom: 28px;
+    color: #8c5a36;
+    font-size: 12px;
+    line-height: 1.5;
+}
+
+.password-info i {
+    color: var(--primary);
+    font-size: 19px;
+}
+
+/* Labels */
+
+.password-label {
+    display: block;
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--dark);
+    margin-bottom: 8px;
+}
+
+/* Input Fields */
+
+.password-input-wrapper {
+    position: relative;
+}
+
+.password-input-wrapper > i {
+    position: absolute;
+    left: 15px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: var(--secondary);
+    font-size: 15px;
+    z-index: 2;
+}
+
+.password-input-wrapper .form-control {
+    height: 48px;
+    padding-left: 43px;
+    border: 1px solid #f0dfd2;
+    border-radius: 10px;
+    background: #fffaf6;
+    font-size: 13px;
+    color: var(--dark);
+    transition: 0.25s;
+}
+
+.password-input-wrapper .form-control:focus {
+    background: #ffffff;
+    border-color: var(--primary);
+    box-shadow: 0 0 0 3px rgba(255,107,0,0.1);
+}
+
+.password-input-wrapper .form-control::placeholder {
+    color: #b5aaa2;
+}
+
+/* Validation */
+
+.password-input-wrapper .form-control.is-invalid {
+    border-color: #dc3545;
+}
+
+.password-input-wrapper .form-control.is-invalid:focus {
+    box-shadow: 0 0 0 3px rgba(220,53,69,0.1);
+}
+
+/* Buttons */
+
+.password-action-buttons {
+    display: flex;
+    gap: 12px;
+    margin-top: 30px;
+}
+
+.password-cancel-btn,
+.password-update-btn {
+    flex: 1;
+    height: 46px;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 13px;
+    font-weight: 600;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.password-cancel-btn {
+    background: #fff3e9;
+    color: #8c5a36;
+    border: 1px solid #f5ddca;
+}
+
+.password-cancel-btn:hover {
+    background: #ffe5d1;
+    color: var(--dark);
+}
+
+.password-update-btn {
+    background: linear-gradient(135deg, var(--primary), var(--secondary));
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+.password-update-btn:hover {
+    background: var(--primary);
+    color: white;
+    transform: translateY(-2px);
+    box-shadow: 0 5px 12px rgba(255,107,0,0.25);
+}
+
+/* Responsive */
+
+@media (max-width: 576px) {
+
+    .password-edit-body {
+        padding: 25px 20px;
+    }
+
+    .password-edit-header {
+        padding: 30px 15px 25px;
+    }
+
+    .password-edit-header h2 {
+        font-size: 22px;
+    }
+
+    .password-action-buttons {
+        flex-direction: column-reverse;
+    }
+
+}
+
+
+
+/* ========================================================================================================================================
+   CREATE ADMIN PAGE
+===========================================================================================================================================*/
+
+.create-admin-page {
+    background: var(--light);
+    min-height: 100vh;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+/* Main Card */
+
+.create-admin-card {
+    background: #ffffff;
+    border-radius: 18px;
+    overflow: hidden;
+    box-shadow: 0 10px 35px rgba(255,107,0,0.09);
+}
+
+/* Header */
+
+.create-admin-header {
+    background: linear-gradient(
+        135deg,
+        var(--primary),
+        var(--secondary)
+    );
+    color: white;
+    text-align: center;
+    padding: 38px 20px 30px;
+    position: relative;
+}
+
+.admin-list-btn {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    padding: 9px 13px;
+    border: 1px solid rgba(255,255,255,0.4);
+    border-radius: 8px;
+    color: white;
+    font-size: 11px;
+    font-weight: 600;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.admin-list-btn:hover {
+    background: white;
+    color: var(--primary);
+}
+
+.create-admin-icon {
+    width: 55px;
+    height: 55px;
+    background: rgba(255,255,255,0.2);
+    border-radius: 16px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 24px;
+    margin: 15px auto 12px;
+}
+
+.create-admin-header h2 {
+    font-size: 24px;
+    font-weight: 700;
+    margin-bottom: 5px;
+}
+
+.create-admin-header p {
+    font-size: 13px;
+    color: rgba(255,255,255,0.85);
+    margin: 0;
+}
+
+/* Form Body */
+
+.create-admin-body {
+    padding: 35px;
+}
+
+/* Labels */
+
+.create-admin-label {
+    display: block;
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--dark);
+    margin-bottom: 8px;
+}
+
+/* Input Fields */
+
+.create-admin-input-wrapper {
+    position: relative;
+}
+
+.create-admin-input-wrapper > i:first-child {
+    position: absolute;
+    left: 15px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: var(--secondary);
+    font-size: 15px;
+    z-index: 2;
+}
+
+.create-admin-input-wrapper .form-control {
+    height: 48px;
+    padding-left: 43px;
+    padding-right: 45px;
+    border: 1px solid #f0dfd2;
+    border-radius: 10px;
+    background: #fffaf6;
+    font-size: 13px;
+    color: var(--dark);
+    transition: 0.25s;
+}
+
+.create-admin-input-wrapper .form-control:focus {
+    background: #ffffff;
+    border-color: var(--primary);
+    box-shadow: 0 0 0 3px rgba(255,107,0,0.1);
+}
+
+.create-admin-input-wrapper .form-control::placeholder {
+    color: #b5aaa2;
+}
+
+/* Password Toggle */
+
+.password-toggle-btn {
+    position: absolute;
+    right: 12px;
+    top: 50%;
+    transform: translateY(-50%);
+    background: transparent;
+    border: none;
+    color: #aaa;
+    font-size: 14px;
+    cursor: pointer;
+    z-index: 3;
+}
+
+.password-toggle-btn:hover {
+    color: var(--primary);
+}
+
+/* Validation */
+
+.create-admin-input-wrapper .form-control.is-invalid {
+    border-color: #dc3545;
+}
+
+/* Submit Button */
+
+.create-admin-actions {
+    margin-top: 30px;
+}
+
+.create-admin-submit-btn {
+    width: 100%;
+    height: 49px;
+    border: none;
+    border-radius: 10px;
+    background: linear-gradient(
+        135deg,
+        var(--primary),
+        var(--secondary)
+    );
+    color: white;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.create-admin-submit-btn:hover {
+    background: var(--primary);
+    transform: translateY(-2px);
+    box-shadow: 0 6px 15px rgba(255,107,0,0.23);
+}
+
+/* Responsive */
+
+@media (max-width: 576px) {
+
+    .create-admin-body {
+        padding: 25px 20px;
+    }
+
+    .create-admin-header {
+        padding: 35px 15px 25px;
+    }
+
+    .create-admin-header h2 {
+        font-size: 21px;
+    }
+
+    .admin-list-btn {
+        top: 12px;
+        right: 12px;
+    }
+
+}
+/* Back Button */
+
+.create-admin-back-btn {
+    position: absolute;
+    top: 20px;
+    left: 20px;
+    width: 38px;
+    height: 38px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    border: 1px solid rgba(255,255,255,0.4);
+    border-radius: 10px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.create-admin-back-btn:hover {
+    background: white;
+    color: var(--primary);
+}
+
+
+/* =====================================================================================================================================
+   ADMIN ACCOUNT MANAGEMENT
+========================================================================================================================================== */
+
+.admin-account-page {
+    background: var(--light);
+    min-height: 100vh;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+/* PAGE HEADER */
+
+.admin-page-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 28px;
+}
+
+.admin-page-header h3 {
+    color: var(--dark);
+    font-size: 24px;
+    font-weight: 700;
+    margin-bottom: 5px;
+}
+
+.admin-page-header p {
+    color: #999;
+    font-size: 13px;
+    margin: 0;
+}
+
+/* USER LIST BUTTON */
+
+.user-list-btn {
+    background: linear-gradient(
+        135deg,
+        var(--primary),
+        var(--secondary)
+    );
+    color: white;
+    padding: 11px 20px;
+    border-radius: 9px;
+    font-size: 13px;
+    font-weight: 600;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.user-list-btn:hover {
+    color: white;
+    transform: translateY(-2px);
+    box-shadow: 0 5px 12px rgba(255,107,0,0.2);
+}
+
+/* =====================================
+   ADMIN COUNT CARD
+===================================== */
+
+.admin-count-card {
+    background: white;
+    border-radius: 13px;
+    padding: 20px;
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    height: 100%;
+    box-shadow: 0 4px 18px rgba(0,0,0,0.04);
+    border: 1px solid #f5e9df;
+}
+
+.admin-count-icon {
+    width: 52px;
+    height: 52px;
+    min-width: 52px;
+    border-radius: 12px;
+    background: #fff0e5;
+    color: var(--primary);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 22px;
+}
+
+.admin-count-card p {
+    color: #999;
+    font-size: 12px;
+    margin-bottom: 4px;
+}
+
+.admin-count-card h3 {
+    color: var(--dark);
+    font-size: 25px;
+    font-weight: 700;
+    margin: 0;
+}
+
+/* =====================================
+   SEARCH SECTION
+===================================== */
+
+.admin-search-card {
+    background: white;
+    padding: 20px;
+    border-radius: 13px;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    box-shadow: 0 4px 18px rgba(0,0,0,0.04);
+    border: 1px solid #f5e9df;
+}
+
+.admin-search-card form {
+    width: 100%;
+}
+
+.admin-search-wrapper {
+    display: flex;
+    align-items: center;
+    background: #fffaf6;
+    border: 1px solid #f0dfd2;
+    border-radius: 9px;
+    padding-left: 15px;
+    overflow: hidden;
+    transition: 0.25s;
+}
+
+.admin-search-wrapper:focus-within {
+    border-color: var(--primary);
+    box-shadow: 0 0 0 3px rgba(255,107,0,0.08);
+}
+
+.admin-search-wrapper > i {
+    color: var(--secondary);
+    font-size: 14px;
+}
+
+.admin-search-wrapper input {
+    flex: 1;
+    min-width: 0;
+    border: none;
+    outline: none;
+    background: transparent;
+    padding: 12px;
+    font-size: 13px;
+    color: var(--dark);
+}
+
+.admin-search-wrapper input::placeholder {
+    color: #aaa;
+}
+
+.admin-search-wrapper button {
+    height: 43px;
+    padding: 0 20px;
+    border: none;
+    background: var(--primary);
+    color: white;
+    font-size: 13px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.admin-search-wrapper button:hover {
+    background: #e65f00;
+}
+
+/* =====================================
+   TABLE CARD
+===================================== */
+
+.admin-table-card {
+    background: white;
+    border-radius: 13px;
+    overflow: hidden;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.04);
+    border: 1px solid #f5e9df;
+}
+
+/* TABLE HEADER */
+
+.admin-table-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 22px 24px;
+    border-bottom: 1px solid #f3eee9;
+}
+
+.admin-table-header h5 {
+    color: var(--dark);
+    font-size: 16px;
+    font-weight: 700;
+    margin-bottom: 4px;
+}
+
+.admin-table-header p {
+    color: #999;
+    font-size: 12px;
+    margin: 0;
+}
+
+.admin-total-badge {
+    background: #fff0e5;
+    color: var(--primary);
+    padding: 7px 13px;
+    border-radius: 20px;
+    font-size: 11px;
+    font-weight: 700;
+}
+
+/* =====================================
+   TABLE DESIGN
+===================================== */
+
+.admin-account-table {
+    margin: 0;
+    vertical-align: middle;
+    white-space: nowrap;
+}
+
+.admin-account-table thead th {
+    background: #fff8f0;
+    color: #8c5a36;
+    font-size: 11px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.4px;
+    padding: 16px 15px;
+    border-bottom: 1px solid #f3e5d9;
+}
+
+.admin-account-table tbody td {
+    padding: 15px;
+    font-size: 12px;
+    color: #555;
+    border-bottom: 1px solid #f5f2ef;
+}
+
+.admin-account-table tbody tr {
+    transition: 0.2s;
+}
+
+.admin-account-table tbody tr:hover {
+    background: #fffaf6;
+}
+
+.admin-account-table tbody tr:last-child td {
+    border-bottom: none;
+}
+
+/* ID */
+
+.admin-id {
+    color: var(--primary);
+    font-weight: 700;
+}
+
+/* USER INFORMATION */
+
+.admin-user-info {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-weight: 600;
+    color: var(--dark);
+}
+
+.admin-avatar {
+    width: 34px;
+    height: 34px;
+    min-width: 34px;
+    border-radius: 50%;
+    background: #fff0e5;
+    color: var(--primary);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 13px;
+    font-weight: 700;
+}
+
+/* EMAIL */
+
+.admin-email {
+    color: #777;
+}
+
+/* ROLE */
+
+.admin-role-badge {
+    display: inline-block;
+    background: #fff0e5;
+    color: var(--primary);
+    padding: 6px 10px;
+    border-radius: 6px;
+    font-size: 10px;
+    font-weight: 700;
+    text-transform: capitalize;
+}
+
+/* DATE */
+
+.admin-date {
+    color: #888;
+}
+
+/* PLATFORM */
+
+.admin-platform {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    font-size: 11px;
+    font-weight: 600;
+}
+
+.admin-platform i {
+    font-size: 16px;
+}
+
+.github-icon {
+    color: #222;
+}
+
+.google-icon {
+    color: #4285f4;
+}
+
+.local-icon {
+    color: var(--primary);
+}
+
+/* =====================================
+   ACTION BUTTONS
+===================================== */
+
+.admin-action-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 7px;
+}
+
+.admin-view-btn,
+.admin-delete-btn {
+    width: 32px;
+    height: 32px;
+    border-radius: 7px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 12px;
+    cursor: pointer;
+    transition: 0.25s;
+}
+
+.admin-view-btn {
+    background: #fff0e5;
+    color: var(--primary);
+    border: 1px solid #ffe0c7;
+    text-decoration: none;
+}
+
+.admin-view-btn:hover {
+    background: var(--primary);
+    color: white;
+}
+
+.admin-delete-btn {
+    background: #fff1f1;
+    color: #dc3545;
+    border: 1px solid #f8d7da;
+}
+
+.admin-delete-btn:hover {
+    background: #dc3545;
+    color: white;
+}
+
+/* =====================================
+   EMPTY STATE
+===================================== */
+
+.admin-empty-state {
+    padding: 55px 15px;
+    text-align: center;
+}
+
+.admin-empty-state > i {
+    font-size: 38px;
+    color: #ffbd91;
+    margin-bottom: 15px;
+}
+
+.admin-empty-state h5 {
+    color: var(--dark);
+    font-size: 15px;
+    font-weight: 700;
+}
+
+.admin-empty-state p {
+    color: #999;
+    font-size: 12px;
+    margin: 0;
+}
+
+/* =====================================
+   RESPONSIVE
+===================================== */
+
+@media (max-width: 768px) {
+
+    .admin-page-header {
+        align-items: flex-start;
+        gap: 15px;
+    }
+
+    .admin-page-header h3 {
+        font-size: 20px;
+    }
+
+    .admin-page-header p {
+        font-size: 11px;
+    }
+
+    .user-list-btn {
+        padding: 9px 12px;
+        font-size: 11px;
+        white-space: nowrap;
+    }
+
+    .admin-table-header {
+        padding: 18px 15px;
+    }
+
+}
+
+@media (max-width: 576px) {
+
+    .admin-page-header {
+        flex-direction: column;
+    }
+
+    .admin-search-card {
+        padding: 15px;
+    }
+
+    .admin-count-card {
+        padding: 15px;
+    }
+
+    .admin-table-header h5 {
+        font-size: 14px;
+    }
+
+    .admin-total-badge {
+        font-size: 10px;
+    }
+
+}
+
+/* ========================================================================================================================================= */
+
+
+/* =====================================
+   ADMIN DETAIL PAGE
+===================================== */
+
+.admin-detail-page {
+    background: var(--light);
+    min-height: 100vh;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+/* Page Header */
+
+.admin-detail-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 25px;
+}
+
+.admin-detail-top h3 {
+    color: var(--dark);
+    font-size: 24px;
+    font-weight: 700;
+    margin-bottom: 5px;
+}
+
+.admin-detail-top p {
+    color: #999;
+    font-size: 13px;
+    margin: 0;
+}
+
+.admin-detail-back {
+    display: inline-flex;
+    align-items: center;
+    padding: 11px 17px;
+    background: white;
+    border: 1px solid #f0dfd2;
+    border-radius: 9px;
+    color: var(--primary);
+    font-size: 12px;
+    font-weight: 600;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.admin-detail-back:hover {
+    background: var(--primary);
+    color: white;
+    transform: translateY(-2px);
+}
+
+/* Main Card */
+
+.admin-detail-card {
+    background: white;
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 8px 30px rgba(255,107,0,0.07);
+    border: 1px solid #f5e9df;
+}
+
+/* =====================================
+   LEFT PROFILE SECTION
+===================================== */
+
+.admin-detail-profile {
+    height: 100%;
+    background: linear-gradient(
+        145deg,
+        #fff3e9,
+        #fffaf6
+    );
+    padding: 45px 25px;
+    text-align: center;
+    border-right: 1px solid #f5e9df;
+}
+
+.admin-detail-image-wrapper {
+    width: 155px;
+    height: 155px;
+    margin: 0 auto 20px;
+}
+
+.admin-detail-image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 5px solid white;
+    box-shadow: 0 5px 18px rgba(255,107,0,0.15);
+}
+
+.admin-detail-profile h4 {
+    font-size: 21px;
+    font-weight: 700;
+    color: var(--dark);
+    margin-bottom: 6px;
+}
+
+.admin-detail-profile > p {
+    font-size: 12px;
+    color: #999;
+    word-break: break-word;
+    margin-bottom: 15px;
+}
+
+.admin-detail-role {
+    display: inline-block;
+    padding: 7px 15px;
+    border-radius: 20px;
+    background: #ffe7d5;
+    color: var(--primary);
+    font-size: 11px;
+    font-weight: 700;
+    text-transform: capitalize;
+}
+
+.admin-profile-divider {
+    height: 1px;
+    background: #f0dfd2;
+    margin: 30px 0 20px;
+}
+
+/* Profile Meta */
+
+.admin-profile-meta {
+    text-align: left;
+}
+
+.admin-profile-meta > div {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 15px;
+    font-size: 12px;
+    color: #777;
+}
+
+.admin-profile-meta i {
+    color: var(--primary);
+    width: 18px;
+    text-align: center;
+}
+
+/* =====================================
+   RIGHT INFORMATION SECTION
+===================================== */
+
+.admin-detail-information {
+    padding: 35px;
+}
+
+.admin-information-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 25px;
+    padding-bottom: 20px;
+    border-bottom: 1px solid #f3eee9;
+}
+
+.admin-information-heading h5 {
+    color: var(--dark);
+    font-size: 17px;
+    font-weight: 700;
+    margin-bottom: 5px;
+}
+
+.admin-information-heading p {
+    color: #999;
+    font-size: 12px;
+    margin: 0;
+}
+
+.admin-information-icon {
+    width: 42px;
+    height: 42px;
+    border-radius: 11px;
+    background: #fff0e5;
+    color: var(--primary);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 18px;
+}
+
+/* Information Items */
+
+.admin-info-item {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 15px 12px;
+    margin-bottom: 8px;
+    border-radius: 10px;
+    transition: 0.25s;
+}
+
+.admin-info-item:hover {
+    background: #fffaf6;
+}
+
+.admin-info-icon {
+    width: 42px;
+    height: 42px;
+    min-width: 42px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #fff3e9;
+    color: var(--primary);
+    border-radius: 10px;
+    font-size: 16px;
+}
+
+.admin-info-item label {
+    display: block;
+    font-size: 11px;
+    color: #999;
+    margin-bottom: 4px;
+}
+
+.admin-info-item p {
+    color: var(--dark);
+    font-size: 13px;
+    font-weight: 600;
+    margin: 0;
+    overflow-wrap: anywhere;
+}
+
+/* =====================================
+   RESPONSIVE
+===================================== */
+
+@media (max-width: 768px) {
+
+    .admin-detail-top {
+        align-items: flex-start;
+        gap: 15px;
+    }
+
+    .admin-detail-top h3 {
+        font-size: 20px;
+    }
+
+    .admin-detail-back {
+        white-space: nowrap;
+        padding: 9px 12px;
+    }
+
+    .admin-detail-profile {
+        border-right: none;
+        border-bottom: 1px solid #f5e9df;
+        padding: 35px 20px;
+    }
+
+    .admin-detail-information {
+        padding: 25px 20px;
+    }
+
+}
+
+@media (max-width: 480px) {
+
+    .admin-detail-top {
+        flex-direction: column;
+    }
+
+    .admin-detail-top h3 {
+        font-size: 19px;
+    }
+
+    .admin-detail-image-wrapper {
+        width: 130px;
+        height: 130px;
+    }
+
+}
+
+/* ==================================================================================================================================== */
+
+
+/* USER LIST PAGE */
+
+.user-list-page {
+    padding-top: 15px;
+    padding-bottom: 20px;
+}
+
+/* HEADER */
+
+.user-list-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 18px;
+}
+
+.user-list-header .input-group {
+    width: 300px;
+}
+
+.user-list-header .form-control {
+    border: 1px solid #ddd;
+    font-size: 13px;
+    padding: 9px 12px;
+}
+
+.user-list-header .form-control:focus {
+    border-color: var(--primary);
+    box-shadow: 0 0 0 2px rgba(255, 107, 0, 0.1);
+}
+
+.user-search-btn {
+    background: var(--primary);
+    color: white;
+    border: none;
+    padding: 0 15px;
+}
+
+.user-search-btn:hover {
+    background: var(--secondary);
+    color: white;
+}
+
+/* TABLE CARD */
+
+.user-list-card {
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+    overflow: hidden;
+}
+
+.user-list-card table {
+    min-width: 900px;
+}
+
+/* TABLE HEADER */
+
+.user-list-card thead {
+    background: var(--primary);
+    color: white;
+}
+
+.user-list-card thead th {
+    padding: 13px 12px;
+    font-size: 13px;
+    font-weight: 600;
+    white-space: nowrap;
+    border: none;
+}
+
+/* TABLE BODY */
+
+.user-list-card tbody td {
+    padding: 12px;
+    font-size: 13px;
+    color: var(--dark);
+    border-bottom: 1px solid #f1f1f1;
+}
+
+.user-list-card tbody tr:last-child td {
+    border-bottom: none;
+}
+
+.user-list-card tbody tr:hover {
+    background: #fff8f0;
+}
+
+/* ROLE */
+
+.user-role {
+    display: inline-block;
+    background: #fff0e5;
+    color: var(--primary);
+    padding: 5px 10px;
+    border-radius: 5px;
+    font-size: 11px;
+    font-weight: 600;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 576px) {
+    .user-list-header {
+        align-items: stretch;
+        flex-direction: column;
+    }
+
+    .user-list-header .input-group {
+        width: 100%;
+    }
+}
+
